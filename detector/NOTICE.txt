@@ -1,0 +1,8 @@
+Model: onnx-community/ai-image-detection-ONNX, model_quantized.onnx
+https://huggingface.co/onnx-community/ai-image-detection-ONNX
+Revision e3cfe99f2841930a040a6281682c10c989965603
+Lineage: capcheck/ai-image-detection, dima806, CIFAKE. Apache 2.0 (APACHE.txt).
+Original model split into nine binary chunks for static hosting. No retraining.
+SHA256 11a8189f453b9bd7f3bbb6527f8aa5a116e6b6559ca933951ed434abf6ac8d95
+ONNX Runtime Web v1.20.1, Microsoft Corporation. MIT (ORT-LICENSE.txt).
+This classifier can misclassify real photos and miss generated content.

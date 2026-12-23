@@ -1,0 +1,58 @@
+[hidden]{display:none!important}
+.login{background:#f4f8f7}
+.login nav,.login .tools,.login .bot{display:none}
+.login header{background:transparent;border:none}
+.login .bar:after{content:"Erode  /  Demo portal";color:#466460;font-size:14px;font-weight:600}
+.login main{padding:3vh 0}
+.entry{display:grid;grid-template-columns:1.1fr 1fr;background:white;border:1px solid #d9e8e4;border-radius:26px;overflow:hidden;box-shadow:0 12px 55px #144d4010}
+.scene{padding:11% 9% 305px;background:url(city.svg) no-repeat 77% bottom/auto 295px,linear-gradient(150deg,#e0f8ed,#c4eee7)}
+.scene h1{font-size:clamp(40px,4.4vw,62px);margin:24px 0;line-height:1.08}
+.scene h1 span{color:#007767}
+.scene p{max-width:395px;color:#3e615e;font-size:18px}
+.access{padding:9% 10%;align-self:center}
+.access h2{font-size:32px;margin-bottom:6px}
+.access label{margin:18px 0}
+.access input{padding:13px}
+.access .tabs{background:#eff4f3;padding:5px;border-radius:13px;display:flex;margin:24px 0 15px}
+.access .tabs button{flex:1;white-space:nowrap;padding:10px 6px;color:#43605b;background:none}
+.access .tabs .selected{background:white;color:var(--main);box-shadow:0 1px 6px #092d2920}
+.access .primary{margin:2px 0 16px;font-size:16px;height:51px}
+.access .notice{margin-bottom:12px}
+.access .notice button{text-decoration:underline}
+.login footer{text-align:center;padding-bottom:30px}
+.entry .eyebrow{font-size:15px}
+#out{color:#06685e;font-size:14px}
+#bad,.bad,.s5{color:#97341e;background:#ffede9;border-radius:9px}
+#bad:not(:empty),.bad:not(:empty){padding:10px;margin:8px 0;font-size:14px}
+dialog{width:min(560px,95vw)}
+dialog.wide{width:min(740px,95vw)}
+.proof{display:grid;grid-template-columns:repeat(auto-fit,minmax(175px,1fr));gap:12px}
+.proof img,.proof button,.preview{width:100%;border-radius:12px}
+.proof img{height:160px;object-fit:contain;background:#eef4f3}
+.proof button{display:block;text-align:left}
+.preview{object-fit:contain;max-height:250px}
+#feed{max-height:35vh;overflow:auto;background:#f5f8f8;margin-top:14px;border-radius:14px;padding:1px 14px}
+#feed img{width:100%;max-height:195px;object-fit:contain}
+.me small{color:#d7fffa}
+#feed .bubble{background:white}
+#feed .me{background:#026f62}
+.verify{padding:16px;border:1px solid #dce9e6;border-radius:14px;margin:18px 0}
+.verify .btn{margin-top:9px}
+.verify input[type=checkbox]{width:18px;height:18px;vertical-align:middle;margin:0 6px 0 0}
+.danger{color:#ab4225}
+.stats .panel{font-weight:600;color:#375956}
+.stats b{color:#006f61}
+#toast{position:fixed;bottom:20px;left:20px;right:20px;margin:auto;max-width:480px;text-align:center;background:#143e39;color:white;padding:12px;border-radius:12px;z-index:10}
+.s3{background:#fff0d9;color:#915000}
+details{margin-top:15px}
+summary{cursor:pointer;font-weight:600;color:#006e60}
+@media(max-width:900px){.entry{grid-template-columns:1fr 1fr}.scene{background-size:auto 230px,cover;padding:40px 25px 245px}.access{padding:26px 18px}.tools{gap:9px}.login .bar{height:60px}}
+@media(max-width:730px){.entry{display:block}.scene{background-size:auto 138px,cover;background-position:right bottom;padding:20px 16px 140px}.scene h1{font-size:33px;margin:10px 0}.scene p{font-size:14px}.entry .eyebrow{font-size:12px}.login main{padding:14px 0}.access h2{font-size:25px}.access .tabs{margin:14px 0}.access .tabs button{font-size:13px}.access label{margin:12px 0}.access input{padding:9px}.access{padding:18px}.login .bar:after{font-size:12px}.tools .avatar{display:none}.tools>button:first-child{border:0;padding:0}.tools button{font-size:12px}#out{font-size:12px}.proof{grid-template-columns:1fr 1fr}.proof img{height:110px}.verify{padding:10px}.thead{display:none}.record .pill{max-width:104px}}
+.screening{border:1px solid #cee6df;border-radius:15px;padding:16px;margin:16px 0;background:#f7fcfa}
+.screening .flex{gap:10px}
+.screening .round{background:#d9f2e9;color:#006c5f;display:grid;place-items:center;flex-shrink:0}
+.screening #analysis{font-size:14px;margin:12px 0}
+.screening #preview img{max-height:170px}
+.agree{display:flex;align-items:flex-start;gap:10px}
+.agree input{width:18px;height:18px;margin:2px 0 0;flex-shrink:0;accent-color:var(--main)}
+button:disabled{opacity:.55;cursor:not-allowed}
